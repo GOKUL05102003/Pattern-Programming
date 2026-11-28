@@ -44,7 +44,8 @@ Patterns/
 │   ├── RigthSideTriangle.py         # Day 05: Right-sided upright triangle
 │   ├── RightInvertedTriangle.py     # Day 06: Inverted right-sided triangle
 │   ├── RightTriangleOutline.py      # Day 07: Hollow right-sided triangle outline
-│   └── RightTriangleInvertedOutline.py # Day 08: Hollow inverted right-sided triangle outline
+│   ├── RightTriangleInvertedOutline.py # Day 08: Hollow inverted right-sided triangle outline
+│   └── CenterTriangle.py            # Day 09: Equilateral centered triangle
 │
 ├── Number-Pattern/                  # (Upcoming) Number triangles, Pascal, Floyd's
 ├── Alphabet-Pattern/                # (Upcoming) Character pyramids, letter matrices
@@ -65,6 +66,7 @@ Patterns/
 | **06** | Right Inverted Triangle | Star | [`RightInvertedTriangle.py`](./Star-Pattern/RightInvertedTriangle.py) | `***`<br>` **`<br>`  *` |
 | **07** | Right Triangle Outline | Star | [`RightTriangleOutline.py`](./Star-Pattern/RightTriangleOutline.py) | `    *`<br>`   **`<br>`  * *`<br>` *  *`<br>`*****` |
 | **08** | Inverted Right Triangle Outline | Star | [`RightTriangleInvertedOutline.py`](./Star-Pattern/RightTriangleInvertedOutline.py) | `*****`<br>` *  *`<br>`  * *`<br>`   **`<br>`    *` |
+| **09** | Center Triangle | Star | [`CenterTriangle.py`](./Star-Pattern/CenterTriangle.py) | `  *`<br>` * *`<br>`* * *` |
 
 ---
 
@@ -92,6 +94,7 @@ python Star-Pattern/RigthSideTriangle.py
 python Star-Pattern/RightInvertedTriangle.py
 python Star-Pattern/RightTriangleOutline.py
 python Star-Pattern/RightTriangleInvertedOutline.py
+python Star-Pattern/CenterTriangle.py
 ```
 
 ### 3. Provide Input
