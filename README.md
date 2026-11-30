@@ -41,7 +41,7 @@ Patterns/
 │   ├── LeftReverseTriangle.py       # Day 02: Inverted left-sided triangle
 │   ├── LeftTriangleOutline.py       # Day 03: Hollow left-sided triangle outline
 │   ├── LeftTriangleInvertedOutline.py # Day 04: Hollow inverted left-sided triangle outline
-│   ├── RigthSideTriangle.py         # Day 05: Right-sided upright triangle
+│   ├── RightSideTriangle.py         # Day 05: Right-sided upright triangle
 │   ├── RightInvertedTriangle.py     # Day 06: Inverted right-sided triangle
 │   ├── RightTriangleOutline.py      # Day 07: Hollow right-sided triangle outline
 │   ├── RightTriangleInvertedOutline.py # Day 08: Hollow inverted right-sided triangle outline
@@ -63,7 +63,7 @@ Patterns/
 | **02** | Left Reverse Triangle | Star | [`LeftReverseTriangle.py`](./Star-Pattern/LeftReverseTriangle.py) | `***`<br>`**`<br>`*` |
 | **03** | Left Triangle Outline | Star | [`LeftTriangleOutline.py`](./Star-Pattern/LeftTriangleOutline.py) | `*`<br>`**`<br>`* *`<br>`*  *`<br>`*****` |
 | **04** | Inverted Left Triangle Outline | Star | [`LeftTriangleInvertedOutline.py`](./Star-Pattern/LeftTriangleInvertedOutline.py) | `*****`<br>`*  *`<br>`* *`<br>`**`<br>`*` |
-| **05** | Right-Sided Triangle | Star | [`RigthSideTriangle.py`](./Star-Pattern/RigthSideTriangle.py) | `  *`<br>` **`<br>`***` |
+| **05** | Right-Sided Triangle | Star | [`RightSideTriangle.py`](./Star-Pattern/RightSideTriangle.py) | `  *`<br>` **`<br>`***` |
 | **06** | Right Inverted Triangle | Star | [`RightInvertedTriangle.py`](./Star-Pattern/RightInvertedTriangle.py) | `***`<br>` **`<br>`  *` |
 | **07** | Right Triangle Outline | Star | [`RightTriangleOutline.py`](./Star-Pattern/RightTriangleOutline.py) | `    *`<br>`   **`<br>`  * *`<br>` *  *`<br>`*****` |
 | **08** | Inverted Right Triangle Outline | Star | [`RightTriangleInvertedOutline.py`](./Star-Pattern/RightTriangleInvertedOutline.py) | `*****`<br>` *  *`<br>`  * *`<br>`   **`<br>`    *` |
@@ -92,7 +92,7 @@ python Star-Pattern/LeftSideTriangle.py
 python Star-Pattern/LeftReverseTriangle.py
 python Star-Pattern/LeftTriangleOutline.py
 python Star-Pattern/LeftTriangleInvertedOutline.py
-python Star-Pattern/RigthSideTriangle.py
+python Star-Pattern/RightSideTriangle.py
 python Star-Pattern/RightInvertedTriangle.py
 python Star-Pattern/RightTriangleOutline.py
 python Star-Pattern/RightTriangleInvertedOutline.py
