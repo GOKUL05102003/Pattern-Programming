@@ -1,0 +1,39 @@
+# Day 14: Hollow Diamond Outline
+
+n = int(input("Enter the no. of Rows: "))
+
+# Upper half of diamond outline
+for i in range(1, n + 1):
+    for j in range(1, n - i + 1):
+        print(" ", end="")
+    for k in range(1, 2 * i):
+        if k == 1 or k == 2 * i - 1:
+            print("*", end="")
+        else:
+            print(" ", end="")
+    print()
+
+# Lower half of diamond outline
+for i in range(n - 1, 0, -1):
+    for j in range(1, n - i + 1):
+        print(" ", end="")
+    for k in range(1, 2 * i):
+        if k == 1 or k == 2 * i - 1:
+            print("*", end="")
+        else:
+            print(" ", end="")
+    print()
+
+'''
+Visual Output (n = 5):
+Enter the no. of Rows: 5
+    *
+   * *
+  *   *
+ *     *
+*       *
+ *     *
+  *   *
+   * *
+    *
+'''
