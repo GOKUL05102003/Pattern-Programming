@@ -51,7 +51,8 @@ Patterns/
 │   ├── CenterInvertedTriangleOutline.py # Day 12: Hollow inverted centered triangle outline
 │   ├── DiamondPattern.py            # Day 13: Solid diamond star pattern
 │   ├── HollowDiamond.py             # Day 14: Hollow diamond outline
-│   └── HourglassPattern.py          # Day 15: Solid hourglass star pattern
+│   ├── HourglassPattern.py          # Day 15: Solid hourglass star pattern
+│   └── HollowHourglass.py           # Day 16: Hollow hourglass outline
 │
 ├── Number-Pattern/                  # (Upcoming) Number triangles, Pascal, Floyd's
 ├── Alphabet-Pattern/                # (Upcoming) Character pyramids, letter matrices
@@ -79,6 +80,7 @@ Patterns/
 | **13** | Diamond Pattern | Star | [`DiamondPattern.py`](./Star-Pattern/DiamondPattern.py) | `  *`<br>` * *`<br>`* * *`<br>` * *`<br>`  *` |
 | **14** | Hollow Diamond | Star | [`HollowDiamond.py`](./Star-Pattern/HollowDiamond.py) | `  *`<br>` * *`<br>`*   *`<br>` * *`<br>`  *` |
 | **15** | Hourglass Pattern | Star | [`HourglassPattern.py`](./Star-Pattern/HourglassPattern.py) | `* * *`<br>` * *`<br>`  *`<br>` * *`<br>`* * *` |
+| **16** | Hollow Hourglass | Star | [`HollowHourglass.py`](./Star-Pattern/HollowHourglass.py) | `*******`<br>` *   *`<br>`  * *`<br>`   *`<br>`  * *`<br>` *   *`<br>`*******` |
 
 ---
 
@@ -113,6 +115,7 @@ python Star-Pattern/CenterInvertedTriangleOutline.py
 python Star-Pattern/DiamondPattern.py
 python Star-Pattern/HollowDiamond.py
 python Star-Pattern/HourglassPattern.py
+python Star-Pattern/HollowHourglass.py
 ```
 
 ### 3. Provide Input
