@@ -53,7 +53,8 @@ Patterns/
 │   ├── HollowDiamond.py             # Day 14: Hollow diamond outline
 │   ├── HourglassPattern.py          # Day 15: Solid hourglass star pattern
 │   ├── HollowHourglass.py           # Day 16: Hollow hourglass outline
-│   └── SolidSquare.py               # Day 17: Solid star square
+│   ├── SolidSquare.py               # Day 17: Solid star square
+│   └── HollowSquare.py              # Day 18: Hollow square outline
 │
 ├── Number-Pattern/                  # (Upcoming) Number triangles, Pascal, Floyd's
 ├── Alphabet-Pattern/                # (Upcoming) Character pyramids, letter matrices
@@ -83,6 +84,7 @@ Patterns/
 | **15** | Hourglass Pattern | Star | [`HourglassPattern.py`](./Star-Pattern/HourglassPattern.py) | `* * *`<br>` * *`<br>`  *`<br>` * *`<br>`* * *` |
 | **16** | Hollow Hourglass | Star | [`HollowHourglass.py`](./Star-Pattern/HollowHourglass.py) | `*******`<br>` *   *`<br>`  * *`<br>`   *`<br>`  * *`<br>` *   *`<br>`*******` |
 | **17** | Solid Square | Star | [`SolidSquare.py`](./Star-Pattern/SolidSquare.py) | `* * *`<br>`* * *`<br>`* * *` |
+| **18** | Hollow Square | Star | [`HollowSquare.py`](./Star-Pattern/HollowSquare.py) | `* * * *`<br>`*     *`<br>`*     *`<br>`* * * *` |
 
 ---
 
@@ -119,6 +121,7 @@ python Star-Pattern/HollowDiamond.py
 python Star-Pattern/HourglassPattern.py
 python Star-Pattern/HollowHourglass.py
 python Star-Pattern/SolidSquare.py
+python Star-Pattern/HollowSquare.py
 ```
 
 ### 3. Provide Input
