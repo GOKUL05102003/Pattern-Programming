@@ -55,7 +55,8 @@ Patterns/
 │   ├── HollowHourglass.py           # Day 16: Hollow hourglass outline
 │   ├── SolidSquare.py               # Day 17: Solid star square
 │   ├── HollowSquare.py              # Day 18: Hollow square outline
-│   └── RhombusPattern.py            # Day 19: Solid slanted rhombus
+│   ├── RhombusPattern.py            # Day 19: Solid slanted rhombus
+│   └── HollowRhombus.py             # Day 20: Hollow slanted rhombus
 │
 ├── Number-Pattern/                  # (Upcoming) Number triangles, Pascal, Floyd's
 ├── Alphabet-Pattern/                # (Upcoming) Character pyramids, letter matrices
@@ -87,6 +88,7 @@ Patterns/
 | **17** | Solid Square | Star | [`SolidSquare.py`](./Star-Pattern/SolidSquare.py) | `* * *`<br>`* * *`<br>`* * *` |
 | **18** | Hollow Square | Star | [`HollowSquare.py`](./Star-Pattern/HollowSquare.py) | `* * * *`<br>`*     *`<br>`*     *`<br>`* * * *` |
 | **19** | Rhombus Pattern | Star | [`RhombusPattern.py`](./Star-Pattern/RhombusPattern.py) | `  * * *`<br>` * * *`<br>`* * *` |
+| **20** | Hollow Rhombus | Star | [`HollowRhombus.py`](./Star-Pattern/HollowRhombus.py) | `   * * * *`<br>`  *     *`<br>` *     *`<br>`* * * *` |
 
 ---
 
@@ -125,6 +127,7 @@ python Star-Pattern/HollowHourglass.py
 python Star-Pattern/SolidSquare.py
 python Star-Pattern/HollowSquare.py
 python Star-Pattern/RhombusPattern.py
+python Star-Pattern/HollowRhombus.py
 ```
 
 ### 3. Provide Input
