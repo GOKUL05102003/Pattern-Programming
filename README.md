@@ -60,7 +60,8 @@ Patterns/
 │
 ├── Number-Pattern/                  # Number triangles, Pascal, Floyd's
 │   ├── NumberTriangle.py            # Day 21: Increasing number left triangle
-│   └── RepeatedNumberTriangle.py    # Day 22: Repeated row number triangle
+│   ├── RepeatedNumberTriangle.py    # Day 22: Repeated row number triangle
+│   └── InvertedNumberTriangle.py    # Day 23: Inverted number triangle
 │
 ├── Alphabet-Pattern/                # (Upcoming) Character pyramids, letter matrices
 └── Advanced-Pattern/                # (Upcoming) Hollow shapes, butterfly, spirals
@@ -94,6 +95,7 @@ Patterns/
 | **20** | Hollow Rhombus | Star | [`HollowRhombus.py`](./Star-Pattern/HollowRhombus.py) | `   * * * *`<br>`  *     *`<br>` *     *`<br>`* * * *` |
 | **21** | Number Triangle | Number | [`NumberTriangle.py`](./Number-Pattern/NumberTriangle.py) | `1`<br>`1 2`<br>`1 2 3` |
 | **22** | Repeated Number Triangle | Number | [`RepeatedNumberTriangle.py`](./Number-Pattern/RepeatedNumberTriangle.py) | `1`<br>`2 2`<br>`3 3 3` |
+| **23** | Inverted Number Triangle | Number | [`InvertedNumberTriangle.py`](./Number-Pattern/InvertedNumberTriangle.py) | `1 2 3`<br>`1 2`<br>`1` |
 
 ---
 
@@ -135,6 +137,7 @@ python Star-Pattern/RhombusPattern.py
 python Star-Pattern/HollowRhombus.py
 python Number-Pattern/NumberTriangle.py
 python Number-Pattern/RepeatedNumberTriangle.py
+python Number-Pattern/InvertedNumberTriangle.py
 ```
 
 ### 3. Provide Input
