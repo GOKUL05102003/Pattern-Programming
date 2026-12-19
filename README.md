@@ -65,7 +65,8 @@ Patterns/
 │   ├── ReverseNumberTriangle.py     # Day 24: Reverse countdown number triangle
 │   ├── RightNumberTriangle.py       # Day 25: Right-aligned number triangle
 │   ├── NumberPyramid.py             # Day 26: Centered number pyramid
-│   └── PalindromeNumberPyramid.py   # Day 27: Palindromic number pyramid
+│   ├── PalindromeNumberPyramid.py   # Day 27: Palindromic number pyramid
+│   └── FloydsTriangle.py            # Day 28: Floyd's sequential number triangle
 │
 ├── Alphabet-Pattern/                # (Upcoming) Character pyramids, letter matrices
 └── Advanced-Pattern/                # (Upcoming) Hollow shapes, butterfly, spirals
@@ -104,6 +105,7 @@ Patterns/
 | **25** | Right Number Triangle | Number | [`RightNumberTriangle.py`](./Number-Pattern/RightNumberTriangle.py) | `    1`<br>`  1 2`<br>`1 2 3` |
 | **26** | Number Pyramid | Number | [`NumberPyramid.py`](./Number-Pattern/NumberPyramid.py) | `  1`<br>` 1 2`<br>`1 2 3` |
 | **27** | Palindrome Number Pyramid | Number | [`PalindromeNumberPyramid.py`](./Number-Pattern/PalindromeNumberPyramid.py) | `    1`<br>`  1 2 1`<br>`1 2 3 2 1` |
+| **28** | Floyd's Triangle | Number | [`FloydsTriangle.py`](./Number-Pattern/FloydsTriangle.py) | `1`<br>`2 3`<br>`4 5 6`<br>`7 8 9 10` |
 
 ---
 
@@ -150,6 +152,7 @@ python Number-Pattern/ReverseNumberTriangle.py
 python Number-Pattern/RightNumberTriangle.py
 python Number-Pattern/NumberPyramid.py
 python Number-Pattern/PalindromeNumberPyramid.py
+python Number-Pattern/FloydsTriangle.py
 ```
 
 ### 3. Provide Input
